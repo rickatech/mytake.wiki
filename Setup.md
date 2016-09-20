@@ -1,4 +1,4 @@
-This is a VERY light framework to allow simple account login against a simple account records flat file.  Once logged in subsequent page requests track logged in user via classic session, which allow basic multi-user site features.  This project was preceded by single user super admin bog project.
+This is a VERY light framework to allow multi-user login against a simple account records flat file.  Once logged in subsequent page requests track logged in user via classic session.  This project was preceded by single user super admin bog project.
 
 index.php
     
@@ -33,10 +33,16 @@ config.php
     $version = 'v0.0.2';
     $home_url = '/';
     $actv_url = 'http://mytake.zaptech.com/';
+
+    //  bog settings (optional, see bog project)
     $edit_url =  'https://blog.zaptech.com/?file=mytake/';
     $edit_urla = 'https://blog.zaptech.com/?area=1&file=mytake/';
+
+    //  image gallery (optional, see gfx gallery project)
     $gfx_gallery = $home_url.'gfx.php';
     $gfx_catalog = 'https://blog.zaptech.com/?file=data&area=1';
+
+    //  declare location flat file store for account and other content lookups
     $data_dir = '/Users/fredness/zaptech/blog/content/mytake';
     $login_data = '/profiles_dev.txt';  //  use flat file for user account record
     $catalog_data = $data_dir.'/data_cp';
