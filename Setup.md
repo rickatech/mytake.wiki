@@ -1,4 +1,6 @@
+This is a VERY light framework to allow simple account login against a simple account records flat file.  Once logged in subsequent page requests track logged in user via classic session, which allow basic multi-user site features.  This project was preceded by single user super admin bog project.
 
+index.php
     
     <?PHP
     include 'mobile_detect/Mobile_Detect.php';
@@ -9,7 +11,7 @@
     include "mytake/detect_dev.php";
     session_detect();
     $login_form = 'login disabled';
-    login_state($login_form, $zt_mytake);
+    login_state($login_form, $zt_mytake);  //  This render login form, upper right
 
     /*  URL routing code place here  */
     if (isset($_GET['tag']) ...
@@ -23,3 +25,37 @@
     <BODY>
     </BODY>
     </HTML>
+
+config.php
+
+   <?PHP
+    //  ideally provide comments for lines to use for topical deployments
+    $version = 'v0.0.2';
+    $home_url = '/';
+    $actv_url = 'http://mytake.zaptech.com/';
+    $edit_url =  'https://blog.zaptech.com/?file=mytake/';
+    $edit_urla = 'https://blog.zaptech.com/?area=1&file=mytake/';
+    $gfx_gallery = $home_url.'gfx.php';
+    $gfx_catalog = 'https://blog.zaptech.com/?file=data&area=1';
+    $data_dir = '/Users/fredness/zaptech/blog/content/mytake';
+    $login_data = '/profiles_dev.txt';  //  use flat file for user account record
+    $catalog_data = $data_dir.'/data_cp';
+    
+    $zt_mytake = true;  //   hint to use minimal login format 
+
+    const DESK_WIDTH_MIN = 1024;
+    const DESK_WIDTH_PAD =  144;
+    
+    //  toggle targeted features
+    const FEATURE_COOK =   1;       //  enabled cookie to remember username
+    const FEATURE_PROFILE = 2;      //  login user name has javascript profile call
+    $feature_mask = FEATURE_COOK | FEATURE_PROFILE;
+    
+    //  toggle debug output
+    const DEBUG_DISPSIZE =      1;  //  show screen/window size diminsions
+    const DEBUG_MOBILE_ADMIN = 2;   //  override hiding admin links for mobile
+    $debug_mask = DEBUG_MOBILE_ADMIN;
+    
+    //  cookie customization/enable
+    $cookie_expire = 120;   //  1 minutes (rather short for testing), in production make this 1 week?
+    $cookie_url = '.zaptech.com';  ?>
