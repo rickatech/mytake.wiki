@@ -1,6 +1,6 @@
 This is a VERY light framework to allow multi-user login against a simple account records flat file.  Once logged in subsequent page requests track logged in user via classic session.  This project was preceded by single user super admin bog project.
 
-index.php
+index.php (as 2015?)
     
     <?PHP
     include 'mobile_detect/Mobile_Detect.php';
@@ -26,10 +26,9 @@ index.php
     </BODY>
     </HTML>
 
-config.php
+config.php (as 2015?)
     
     <?PHP
-    //  ideally provide comments for lines to use for topical deployments
     $version = 'v0.0.2';
     $home_url = '/';
     $actv_url = 'http://mytake.zaptech.com/';
