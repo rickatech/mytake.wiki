@@ -27,8 +27,8 @@ index.php
     </HTML>
 
 config.php
-
-   <?PHP
+    
+    <?PHP
     //  ideally provide comments for lines to use for topical deployments
     $version = 'v0.0.2';
     $home_url = '/';
