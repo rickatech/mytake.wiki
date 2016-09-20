@@ -3,7 +3,7 @@ This is a VERY light framework to allow multi-user login against a simple accoun
 This project was preceded by single user super admin bog project.
 
 Requires
-- [mobiledetetect](http://mobiledetect.net/)
+- [mobiledetect](http://mobiledetect.net/)
 
 index.php (as 2015?)
     
