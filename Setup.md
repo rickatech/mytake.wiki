@@ -69,3 +69,7 @@ config.php (as 2015?)
     //  cookie customization/enable
     $cookie_expire = 120;   //  1 minutes (rather short for testing), in production make this 1 week?
     $cookie_url = '.zaptech.com';  ?>
+
+Tutorial
+
+    [ stay tuned ]
