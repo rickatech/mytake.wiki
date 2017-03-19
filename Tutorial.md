@@ -4,6 +4,10 @@ The phpunit branch now has work in progress sample application.  See the tutoria
 
 Current demo projects expect mobiledetect and markdown support libraries have been manually pulled down,  At some point a composer configuration will help manage these dependencies.
 
+Example Virtual Host
+
+For apache, a vhost setup like below should work.  Add custom logging, HTTPS, and other settings to taste.
+
     # mt-test.local`
     
     <Directory /public/mytake/mt/site>`
@@ -18,3 +22,11 @@ Current demo projects expect mobiledetect and markdown support libraries have be
       DocumentRoot /public/mytake/mt/site`
       [ other directives ... ]
     </VirtualHost>`
+
+Assuming vhost is set correctly
+
+    $ cd /public/mytake/mt
+    
+    $ sh mytake/setup/demo1.sh -mb /public/Mobile-Detect -md /public/php-markdown
+    
+      [ now try to browse to http://mt.local.zaptech.org/ ]
