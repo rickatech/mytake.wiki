@@ -29,7 +29,7 @@ Assuming vhost is set correctly and a blog or equivalent group is in place, demo
 
     $ cd /public/mytake/mt
     
-    $ sh mytake/setup/demo1.sh -mb /public/Mobile-Detect -md /public/php-markdown
+    $ sh mytake/setup/demo1.sh -mb /public/Mobile-Detect -md /public/php-markdown -wg blog
     
       [ now try to browse to http://mt.local.zaptech.org/
         or whatever custom URL your vhost is set to honor ]
