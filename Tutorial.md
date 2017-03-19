@@ -30,3 +30,11 @@ Assuming vhost is set correctly
     $ sh mytake/setup/demo1.sh -mb /public/Mobile-Detect -md /public/php-markdown
     
       [ now try to browse to http://mt.local.zaptech.org/ ]
+
+Blog Group
+
+Web server / PHP will need to modify state files in the special bog directory typically placed outside the vhost directory.  The demo1.sh assumes there is a group blog.  Without this the script likely will fail.  The blog group needs to include at least the apache user and any other users that may need to maintain state files.
+
+    $ cat /etc/group | grep blog
+    
+      blog:x:1004:rickatech,apache
