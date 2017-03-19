@@ -53,3 +53,5 @@ Root user commands to create a blog group
     # cat /etc/group | grep blog
     
       blog:x:1005:rickatech,apache
+
+Before the above group will be recognized, may need to restart apache, and the non-root user needs to log out and log back in.
