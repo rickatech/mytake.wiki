@@ -29,7 +29,8 @@ Assuming vhost is set correctly
     
     $ sh mytake/setup/demo1.sh -mb /public/Mobile-Detect -md /public/php-markdown
     
-      [ now try to browse to http://mt.local.zaptech.org/ ]
+      [ now try to browse to http://mt.local.zaptech.org/
+        or whatever custom URL your vhost is set to honor ]
 
 Blog Group
 
