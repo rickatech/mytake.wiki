@@ -34,7 +34,7 @@ Assuming vhost is set correctly
 
 Blog Group
 
-Web server / PHP will need to modify state files in the special bog directory typically placed outside the vhost directory.  **demo1.sh** assumes there is a group _blog_.  Without this the script likely will fail.  The _blog_ group needs to include at least the _apache_ user and any other users that may need to maintain state files.
+Web server / PHP will need to modify state files in the special bog directory typically placed outside the vhost directory.  **demo1.sh** assumes there is a group **blog**.  Without this the script likely will fail.  The **blog** group needs to include at least the **apache** user and any other users that may need to maintain state files.
 
     $ cat /etc/group | grep blog
     
