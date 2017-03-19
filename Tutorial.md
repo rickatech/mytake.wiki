@@ -1,6 +1,6 @@
 Experimental
 
-The phpunit branch now has work in progress sample application.  See the tutorial.txt file.  If all prerequisites are satisfied, demo1.sh script will enable a simple web application that supports registration, login, profile editing, password change, and a basic home page with teaser content.
+The phpunit branch now has work in progress sample application.  See the **tutorial.txt** file.  If all prerequisites are satisfied, **demo1.sh** script will enable a simple web application that supports registration, login, profile editing, password change, and a basic home page with teaser content.
 
 Current demo projects expect mobiledetect and markdown support libraries have been manually pulled down,  At some point a composer configuration will help manage these dependencies.
 
@@ -34,7 +34,7 @@ Assuming vhost is set correctly
 
 Blog Group
 
-Web server / PHP will need to modify state files in the special bog directory typically placed outside the vhost directory.  The demo1.sh assumes there is a group blog.  Without this the script likely will fail.  The blog group needs to include at least the apache user and any other users that may need to maintain state files.
+Web server / PHP will need to modify state files in the special bog directory typically placed outside the vhost directory.  **demo1.sh** assumes there is a group _blog_.  Without this the script likely will fail.  The _blog_ group needs to include at least the _apache_ user and any other users that may need to maintain state files.
 
     $ cat /etc/group | grep blog
     
