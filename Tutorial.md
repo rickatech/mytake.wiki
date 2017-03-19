@@ -23,7 +23,9 @@ For apache, a vhost setup like below should work.  Add custom logging, HTTPS, an
       [ other directives ... ]
     </VirtualHost>`
 
-Assuming vhost is set correctly
+Make sure a group is defined for allowing file state updates (see below).  
+
+Assuming vhost is set correctly and a blog or equivalent group is in place, demo can be created thusly
 
     $ cd /public/mytake/mt
     
