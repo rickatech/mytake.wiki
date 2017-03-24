@@ -55,3 +55,7 @@ Root user commands to create a blog group
       blog:x:1005:rickatech,apache
 
 Before the above group will be recognized, may need to restart apache, and the non-root user needs to log out and log back in.
+
+Email
+
+New account activation requires an email address.  Make sure your vhost is on a server that can send email externally.
