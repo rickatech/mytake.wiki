@@ -16,7 +16,7 @@ Smoke Testing
 
 Quick manual checks after setting up a new instance or making non-trivial changes.
 
-* Home page renders okay.  The key/login icon present
-* Signup/actvation work.  Try copying and pasting activation code, or clicking the activation link.
+* Home Page renders okay, the key image icon is present.
+* Signup/Activation work - both copying and pasting activation code or clicking the activation link.
 * Upon login, the default profile images should be present and correct.
-* Change password should work.
+* Change password works.
