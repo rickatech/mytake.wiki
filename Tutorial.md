@@ -34,6 +34,16 @@ Assuming vhost is set correctly and a blog or equivalent group is in place, demo
       [ now try to browse to http://mt.local.zaptech.org/
         or whatever custom URL your vhost is set to honor ]
 
+OR
+    
+    $ sh mytake/setup/demo1.sh -wg webapp -bg /public/mytake/mt/bog \
+      -mb /public/mytake/mt/mytake/vendor/mobiledetect/mobiledetectlib \
+      -md /public/mytake /mt/mytake/vendor/michelf/php-markdown \
+      -mt /public/mytake/mt/mytake
+    
+      [ another example, this one assumes PHP composer helped
+        resolve Mobile Detect and Markdown dependencies ]
+
 Blog Group
 
 Web server / PHP will need to modify state files in the special bog directory typically placed outside the vhost directory.  **demo1.sh** assumes there is a group **blog**.  The special group is needed to be able to **demo1.sh** as non-root user.  Otherwise the script will leave a file store that will not allow state file updates.  The **blog** group needs to include at least the **apache** user, current user running the script, any other users that may need to maintain state files.  A different group can be specified with -wg parameter.
