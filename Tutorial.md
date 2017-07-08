@@ -60,9 +60,6 @@ Email
 
 New account activation requires an email address.  Make sure your vhost is on a server that can send email externally.
 
-    # telnet 
-
-
     $ dig MX gmail.com
 
       gmail-smtp-in.l.google.com
