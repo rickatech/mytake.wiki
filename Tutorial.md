@@ -58,7 +58,7 @@ Before the above group will be recognized, may need to restart apache, and the n
 
 Email
 
-New account activation requires an email address.  Make sure your vhost is on a server that can send email externally.
+New account activation requires an email address.  Make sure your vhost is on a server that can send email externally.  If you are attempting this from a residential / free ISP, outbound port 25 may be blocked.  If so contact the ISP or migrate your setup to a network that will allow outbound email.  Another alternative is to get a free low volume account with sendgrid or other email provide and set your outbound email service SMARTHOST accordingly.
 
     $ dig MX gmail.com
 
