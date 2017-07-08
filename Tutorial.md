@@ -67,8 +67,6 @@ New account activation requires an email address.  Make sure your vhost is on a 
     $ telnet gmail-smtp-in.l.google.com 25
     
       Connected to gmail-smtp-in.l.google.com.
-      Escape character is '^]'.
-      220 mx.google.com ESMTP d5si5170164pln.520 - gsmtp
-      ^]q
+      ...
 
       telnet> q
