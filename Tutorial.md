@@ -90,3 +90,8 @@ New account activation requires an email address.  Make sure your vhost is on a 
       ...
 
       telnet> q
+
+Recently Broken
+
+* On CentOS 7, the profile image is corrupt after account registration using the demo1.sh demo setup.
+* mcrypt is deprecated, need to find a native, support replacement
