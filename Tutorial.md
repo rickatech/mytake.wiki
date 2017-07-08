@@ -36,6 +36,8 @@ Assuming vhost is set correctly and a blog or equivalent group is in place, demo
 
 OR
     
+    $ cd /public/mytake/mt
+    
     $ sh mytake/setup/demo1.sh -wg webapp -bg /public/mytake/mt/bog \
       -mb /public/mytake/mt/mytake/vendor/mobiledetect/mobiledetectlib \
       -md /public/mytake /mt/mytake/vendor/michelf/php-markdown \
