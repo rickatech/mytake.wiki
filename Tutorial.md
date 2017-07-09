@@ -70,11 +70,11 @@ Before the above group will be recognized, may need to restart apache, and the n
 
 System Dependencies
 
-* php 5.4
+* php >= 5.4
 * php-gd
-* mcrypt - this is problematic as it has been deprecated and will require using [EPEL](https://stackoverflow.com/questions/17109818/install-php-mcrypt-on-centos-6#18553415) external packages.  Considering switching to crypt in the future.
 * Mobile Detect
 * php-markdown
+* ircmaxell/password-compat - since mcrypt is deprecated and password_hash() hasn't been backported, this dependency is only needed for PHP < 5.5
 
 Email
 
