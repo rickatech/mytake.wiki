@@ -40,7 +40,7 @@ OR
     
     $ sh mytake/setup/demo1.sh -wg webapp -bg /public/mytake/mt/bog \
       -mb /public/mytake/mt/mytake/vendor/mobiledetect/mobiledetectlib \
-      -md /public/mytake /mt/mytake/vendor/michelf/php-markdown \
+      -md /public/mytake/mt/mytake/vendor/michelf/php-markdown \
       -mt /public/mytake/mt/mytake
     
       [ another example, this one assumes PHP composer helped
