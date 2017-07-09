@@ -1,6 +1,6 @@
 Experimental
 
-The phpunit branch now has simple stub code for unit testing.  Pull down latest mytake code, change into mytake directory, then just invoke phpunit.  It should automatically run test scripts that are in the tests sub-directory.
+Simple stub code for unit testing is supported as of 2016.  Pull down latest mytake code, change into mytake directory, then just invoke phpunit.  It should automatically run test scripts that are in the tests sub-directory.
 
     $ cd mytake
     
