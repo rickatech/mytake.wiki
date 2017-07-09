@@ -2,7 +2,7 @@ Experimental
 
 The phpunit branch now has work in progress sample application.  See the **tutorial.txt** file.  If all prerequisites are satisfied, **demo1.sh** script will enable a simple web application that supports registration, login, profile editing, password change, and a basic home page with teaser content.
 
-Current demo projects expects [mobiledetect](https://github.com/serbanghita/Mobile-Detect) and [markdown](https://github.com/michelf/php-markdown) support libraries have been manually pulled down,  At some point a composer configuration will help manage these dependencies.
+Current demo projects expects [mobiledetect](https://github.com/serbanghita/Mobile-Detect), [markdown](https://github.com/michelf/php-markdown) support libraries, and several other packages.  As of late 2017, a composer.json file has been added so these dependencies can be managed more easily with [composer](https://getcomposer.org/).
 
 Example Virtual Host
 
