@@ -93,3 +93,4 @@ New account activation requires an email address.  Make sure your vhost is on a 
 Recently Broken
 
 * On CentOS 7, the profile image is corrupt after account registration using the demo1.sh demo setup.
+* Amazon Linux, assuming there are issues until someone can confirm otherwise.
