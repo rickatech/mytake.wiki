@@ -58,9 +58,9 @@ Root user commands to create a blog group
 
     # groupadd blog
     
-    # usermod -a -G mytake0 rickatech
+    # usermod -a -G blog rickatech
     
-    # usermod -a -G mytake0 apache
+    # usermod -a -G blog apache
     
     # cat /etc/group | grep blog
     
