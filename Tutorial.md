@@ -8,20 +8,19 @@ Example Virtual Host
 
 For apache, a vhost setup like below should work.  Add custom logging, HTTPS, and other settings to taste.
 
-    # mt-test.local`
+    # mt-test.local
     
-    <Directory /public/mytake/mt/site>`
-      #   AllowOverride All`
-      Options Indexes FollowSymLinks`
-      AllowOverride None`
-      Require all granted`
-    </Directory>`
+    <Directory /public/mytake/mt/site>
+      Options Indexes FollowSymLinks
+      AllowOverride None
+      Require all granted
+    </Directory>
     
-    <VirtualHost *:80>`
-      ServerName mt.local.zaptech.org`
-      DocumentRoot /public/mytake/mt/site`
+    <VirtualHost *:80>
+      ServerName mt.local.zaptech.org
+      DocumentRoot /public/mytake/mt/site
       [ other directives ... ]
-    </VirtualHost>`
+    </VirtualHost>
 
 Make sure a group is defined for allowing file state updates (see below).  
 
